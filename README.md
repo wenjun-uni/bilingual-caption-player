@@ -2,7 +2,7 @@
 
 ![Bilingual Caption Player](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/bilingual-caption-player/actions/workflows/checks.yml) · **[字幕播放器](https://wenjun-uni.github.io/wenjun-uni/demo/bilingual-caption-player/)** · [发布版本](https://github.com/wenjun-uni/bilingual-caption-player/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/bilingual-caption-player/actions/workflows/checks.yml) · **[字幕播放器](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/bilingual-caption-player/)** · [发布版本](https://github.com/wenjun-uni/bilingual-caption-player/releases)
 
 把一份中英字幕编译为本地 HTML。选取你自己的视频，就能对照逐句字幕、点击跳转、隐藏对照稿、切换语言或全屏播放。无需登录或上传媒体。
 

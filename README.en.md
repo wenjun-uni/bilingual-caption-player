@@ -2,7 +2,7 @@
 
 ![Bilingual Caption Player](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/bilingual-caption-player/actions/workflows/checks.yml) · **[Open player](https://wenjun-uni.github.io/wenjun-uni/demo/bilingual-caption-player/)** · [Releases](https://github.com/wenjun-uni/bilingual-caption-player/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/bilingual-caption-player/actions/workflows/checks.yml) · **[Open player](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/bilingual-caption-player/)** · [Releases](https://github.com/wenjun-uni/bilingual-caption-player/releases)
 
 Compile a Chinese and English subtitle track into a self-contained HTML player, then select a local video and jump between lines. The video stays on your computer.
 
