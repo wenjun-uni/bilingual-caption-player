@@ -1,6 +1,12 @@
 # 双语对照播放器
 
+![Bilingual Caption Player](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/bilingual-caption-player/actions/workflows/checks.yml) · **[字幕播放器](https://wenjun-uni.github.io/wenjun-uni/demo/bilingual-caption-player/)** · [发布版本](https://github.com/wenjun-uni/bilingual-caption-player/releases)
+
 把一份中英字幕编译为本地 HTML。选取你自己的视频，就能对照逐句字幕、点击跳转、隐藏对照稿、切换语言或全屏播放。无需登录或上传媒体。
+
+![Bilingual Caption Player · 示例画面](showcase/preview.png)
 
 ## 生成网页
 
@@ -29,3 +35,11 @@ python3 build.py
 ```sh
 python3 makeapp.py player.html CaptionPlayer.app
 ```
+
+## 相关项目
+
+[Speaking Lab](https://github.com/wenjun-uni/speaking-lab) · [LivePair](https://github.com/wenjun-uni/livepair) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
