@@ -1,0 +1,10 @@
+.DS_Store
+*.app/
+__pycache__/
+player.html
+captions.json
+*.mov
+*.mp4
+*.srt
+*.vtt
+.env*

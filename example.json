@@ -1,0 +1,5 @@
+[
+  [0, 2500, "先在左侧打开一段视频。", "Open a local video to begin."],
+  [2500, 5000, "试着单击这一行。", "Try clicking this line."],
+  [5000, 8000, "也可以切换字幕语言。", "You can also change the subtitle language."]
+]
